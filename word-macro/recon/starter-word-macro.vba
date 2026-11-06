@@ -53,7 +53,7 @@ Sub AutoOpen()
     
     ' Unified server URL (using IP from Macro 1; change if needed)
     Dim serverURL As String
-    serverURL = "http://192.168.45.229" & path
+    serverURL = "http://192.168.45.155" & path
     
     ' Create HTTP request object and send GET request
     Dim http As Object

