@@ -9,6 +9,7 @@
 
 # Important (Update on 6 November 2026)
 `ps-shellcode-runner.ps1` might not work, success rate is damn iffy, I havent distilled why. However, `ps-rev.ps1` works, but can't take in webshell. Hence the flow is `ps-rev.ps1` -> NC shell/Penelope Shell -> Upload sliver.exe in `C:\Users\Public\Downloads` -> Execute to get a callback -> Continue 
+I left `ps-shellcode-runner.ps1` inside because well it's good to have a backup!
 
 ## Usage
 

